@@ -1,1 +1,1 @@
-Welcome to the daehong-food-delivery wiki!
+[USE CASE](https://github.com/JeonDaehong/daehong-food-delivery/wiki/USE-CASE) 
